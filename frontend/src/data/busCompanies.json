@@ -1,0 +1,1174 @@
+{
+  "busCompanies": [
+    {
+      "companyId": "cx001",
+      "name": "Nhà xe Tài Phát Limousine",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r001",
+          "carId": "car001",
+          "companyId": "cx001",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-11T08:00:00",
+          "arrivalTime": "2025-06-11T14:00:00",
+          "carName": "Xe Du Lịch Hoàng Long",
+          "ticketPrice": 220000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.2,
+          "reviews": 187,
+          "ticketsAvailable": 12
+        },
+        {
+          "routeId": "r002",
+          "carId": "car002",
+          "companyId": "cx001",
+          "imgCar": "https://otomiennam.com.vn/wp-content/uploads/2024/08/xe-khach-Kim-Long-34-phong-12.jpg",
+          "departureTime": "2025-06-08T07:30:00",
+          "arrivalTime": "2025-06-08T13:45:00",
+          "carName": "Xe Du Lịch Mai Linh",
+          "ticketPrice": 280000,
+          "img_car": [
+            "https://chothuexevip.vn/uploads/2019/02/8E3A1183.jpg.webp",
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.7,
+          "reviews": 321,
+          "ticketsAvailable": 5
+        },
+        {
+          "routeId": "r001",
+          "carId": "car010",
+          "companyId": "cx001",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-07T08:15:00",
+          "arrivalTime": "2025-06-07T14:30:00",
+          "carName": "Xe Du Lịch Thiên Thành",
+          "ticketPrice": 240000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.4,
+          "reviews": 194,
+          "ticketsAvailable": 9
+        },
+        {
+          "routeId": "r002",
+          "carId": "car011",
+          "companyId": "cx001",
+          "imgCar": "https://otomiennam.com.vn/wp-content/uploads/2024/08/xe-khach-Kim-Long-34-phong-12.jpg",
+          "departureTime": "2025-06-09T07:00:00",
+          "arrivalTime": "2025-06-09T13:10:00",
+          "carName": "Xe Du Lịch Vân Trang",
+          "ticketPrice": 265000,
+          "img_car": [
+            "https://chothuexevip.vn/uploads/2019/02/8E3A1183.jpg.webp",
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.6,
+          "reviews": 289,
+          "ticketsAvailable": 7
+        }
+      ]
+    },
+    {
+      "companyId": "cx002",
+      "name": "Nhà xe Vinh Chung",
+      "address": "Trụ sở chính: 95 Trần Thái Tông, P. Dịch Vọng, Q. Cầu Giấy, Hà Nội",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/07/NX-VINH-CHUNG-1.jpg",
+      "carList": [
+        {
+          "routeId": "r001",
+          "carId": "car001",
+          "companyId": "cx002",
+          "imgCar": "https://motortrip.vn/wp-content/uploads/2021/10/xe-khach-sai-gon-can-tho-13.jpg",
+          "departureTime": "2025-06-20T01:00:00",
+          "arrivalTime": "2025-06-20T11:00:00",
+          "carName": "Vip Phương Huy Luxury",
+          "ticketPrice": 150000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "ticketsAvailable": 20,
+          "stars": 4.5,
+          "reviews": 100
+        },
+        {
+          "routeId": "r001",
+          "carId": "car002",
+          "companyId": "cx002",
+          "imgCar": "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+          "departureTime": "2025-06-09T21:00:00",
+          "arrivalTime": "2025-06-10T11:00:00",
+          "carName": "Vip Phương Huy Luxury",
+          "ticketPrice": 150000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "ticketsAvailable": 20,
+          "stars": 4.5,
+          "reviews": 100
+        },
+        {
+          "routeId": "r009",
+          "carId": "car021",
+          "companyId": "cx002",
+          "imgCar": "https://motortrip.vn/wp-content/uploads/2021/10/xe-khach-sai-gon-can-tho-13.jpg",
+          "departureTime": "2025-06-06T20:00:00",
+          "arrivalTime": "2025-06-07T03:30:00",
+          "carName": "Vip Phương Huy Luxury",
+          "ticketPrice": 150000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "ticketsAvailable": 20,
+          "stars": 4.5,
+          "reviews": 100
+        },
+        {
+          "routeId": "r010",
+          "carId": "car022",
+          "companyId": "cx002",
+          "imgCar": "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+          "departureTime": "2025-06-08T21:00:00",
+          "arrivalTime": "2025-06-09T04:15:00",
+          "carName": "Vip Phương Huy Limousine",
+          "ticketPrice": 150000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "ticketsAvailable": 20,
+          "stars": 4.5,
+          "reviews": 100
+        }
+      ]
+    },
+    {
+      "companyId": "cx003",
+      "name": "Nhà xe Minh Quân Limousine",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r003",
+          "carId": "car003",
+          "companyId": "cx003",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-03T06:00:00",
+          "arrivalTime": "2025-06-03T12:00:00",
+          "carName": "Xe Du Lịch Phương Trang",
+          "ticketPrice": 180000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.0,
+          "reviews": 98,
+          "ticketsAvailable": 18
+        },
+        {
+          "routeId": "r004",
+          "carId": "car004",
+          "companyId": "cx003",
+          "imgCar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s",
+          "departureTime": "2025-06-04T14:00:00",
+          "arrivalTime": "2025-06-04T20:30:00",
+          "carName": "Xe Du Lịch Thành Bưởi",
+          "ticketPrice": 300000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.9,
+          "reviews": 542,
+          "ticketsAvailable": 9
+        },
+        {
+          "routeId": "r011",
+          "carId": "car031",
+          "companyId": "cx003",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-07T06:00:00",
+          "arrivalTime": "2025-06-07T12:15:00",
+          "carName": "Xe Du Lịch Phương Trang",
+          "ticketPrice": 180000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.0,
+          "reviews": 98,
+          "ticketsAvailable": 18
+        },
+        {
+          "routeId": "r012",
+          "carId": "car032",
+          "companyId": "cx003",
+          "imgCar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s",
+          "departureTime": "2025-06-09T14:00:00",
+          "arrivalTime": "2025-06-09T20:30:00",
+          "carName": "Xe Du Lịch Thành Bưởi",
+          "ticketPrice": 300000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.9,
+          "reviews": 542,
+          "ticketsAvailable": 9
+        }
+      ]
+    },
+    {
+      "companyId": "cx004",
+      "name": "Nhà xe Hoàng Long Express",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r005",
+          "carId": "car005",
+          "companyId": "cx004",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-05T09:15:00",
+          "arrivalTime": "2025-06-05T15:00:00",
+          "carName": "Xe Du Lịch Hạnh Cafe",
+          "ticketPrice": 150000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 3.8,
+          "reviews": 76,
+          "ticketsAvailable": 14
+        },
+        {
+          "routeId": "r006",
+          "carId": "car006",
+          "companyId": "cx004",
+          "imgCar": "https://hagianglimousinebus.com/wp-content/uploads/2020/11/xe-khach-ha-giang-meo-vac.jpg",
+          "departureTime": "2025-06-06T07:00:00",
+          "arrivalTime": "2025-06-06T13:00:00",
+          "carName": "Xe Du Lịch Tâm Đức",
+          "ticketPrice": 210000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.3,
+          "reviews": 112,
+          "ticketsAvailable": 6
+        },
+        {
+          "routeId": "r005",
+          "carId": "car007",
+          "companyId": "cx004",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-05T09:15:00",
+          "arrivalTime": "2025-06-05T15:00:00",
+          "carName": "Xe Du Lịch Hạnh Cafe",
+          "ticketPrice": 150000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+           ],
+            "stars": 3.8,
+            "reviews": 76,
+            "ticketsAvailable": 14
+        },
+        {
+          "routeId": "r006",
+          "carId": "car008",
+          "companyId": "cx004",
+          "imgCar": "https://hagianglimousinebus.com/wp-content/uploads/2020/11/xe-khach-ha-giang-meo-vac.jpg",
+          "departureTime": "2025-06-06T07:00:00",
+          "arrivalTime": "2025-06-06T13:00:00",
+          "carName": "Xe Du Lịch Tâm Đức",
+          "ticketPrice": 210000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.3,
+          "reviews": 112,
+          "ticketsAvailable": 6
+        }
+      ]
+    },
+    {
+      "companyId": "cx005",
+      "name": "Nhà xe Vinh Chung",
+      "address": "Trụ sở chính: 95 Trần Thái Tông, P. Dịch Vọng, Q. Cầu Giấy, Hà Nội",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/07/NX-VINH-CHUNG-1.jpg",
+      "carList": [
+        {
+          "routeId": "r010",
+          "carId": "car006",
+          "companyId": "cx005",
+          "imgCar": "https://giaxeoto.vn/admin/upload/images/resize/640-gia-xe-khach-thaco-universe.jpg",
+          "departureTime": "2025-06-11T08:00:00",
+          "arrivalTime": "2025-06-11T18:00:00",
+          "carName": "Xe Du Lịch Hoàng Long",
+          "ticketPrice": 210000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.7,
+          "reviews": 132,
+          "ticketsAvailable": 18
+        },
+        {
+          "routeId": "r022",
+          "carId": "car007",
+          "companyId": "cx005",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-07-02T07:30:00",
+          "arrivalTime": "2025-07-02T15:45:00",
+          "carName": "Xe Du Lịch Thành Bưởi",
+          "ticketPrice": 250000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.8,
+          "reviews": 165,
+          "ticketsAvailable": 12
+        },
+        {
+          "routeId": "r010",
+          "carId": "car008",
+          "companyId": "cx005",
+          "imgCar": "https://giaxeoto.vn/admin/upload/images/resize/640-gia-xe-khach-thaco-universe.jpg",
+          "departureTime": "2025-06-09T08:00:00",
+          "arrivalTime": "2025-06-010T18:00:00",
+          "carName": "Xe Du Lịch Hoàng Long",
+          "ticketPrice": 210000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.7,
+          "reviews": 132,
+          "ticketsAvailable": 18
+        },
+        {
+          "routeId": "r022",
+          "carId": "car009",
+          "companyId": "cx005",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-06T07:30:00",
+          "arrivalTime": "2025-06-08T15:45:00",
+          "carName": "Xe Du Lịch Thành Bưởi",
+          "ticketPrice": 250000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.8,
+          "reviews": 165,
+          "ticketsAvailable": 12
+        }
+      ]
+    },
+    {
+      "companyId": "cx006",
+      "name": "Nhà xe Hưng Thịnh Limousine",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcClKmq1QjWKPtNdtI3TUzR3iFsWA30ZkrDQ&s",
+      "carList": [
+        {
+          "routeId": "r008",
+          "carId": "car008",
+          "companyId": "cx006",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-30T09:00:00",
+          "arrivalTime": "2025-07-01T17:00:00",
+          "carName": "Xe Du Lịch Mai Linh",
+          "ticketPrice": 230000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.2,
+          "reviews": 88,
+          "ticketsAvailable": 15
+        },
+        {
+          "routeId": "r015",
+          "carId": "car009",
+          "companyId": "cx006",
+          "imgCar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNJB9w8WloVZBjn4yzEjjs770FwrZpXb3uQ&s",
+          "departureTime": "2025-06-07T06:45:00",
+          "arrivalTime": "2025-06-07T14:45:00",
+          "carName": "Xe Du Lịch Hải Vân",
+          "ticketPrice": 195000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.0,
+          "reviews": 76,
+          "ticketsAvailable": 19
+        },
+        {
+          "routeId": "r008",
+          "carId": "car011",
+          "companyId": "cx006",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-08T09:00:00",
+          "arrivalTime": "2025-06-08T17:00:00",
+          "carName": "Xe Du Lịch Mai Linh",
+          "ticketPrice": 230000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.2,
+          "reviews": 88,
+          "ticketsAvailable": 15
+        },
+        {
+          "routeId": "r015",
+          "carId": "car010",
+          "companyId": "cx006",
+          "imgCar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNJB9w8WloVZBjn4yzEjjs770FwrZpXb3uQ&s",
+          "departureTime": "2025-06-14T06:45:00",
+          "arrivalTime": "2025-06-15T14:45:00",
+          "carName": "Xe Du Lịch Hải Vân",
+          "ticketPrice": 195000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.0,
+          "reviews": 76,
+          "ticketsAvailable": 19
+        }
+      ]
+    },
+    {
+      "companyId": "cx007",
+      "name": "Nhà xe Thành Công Travel",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r018",
+          "carId": "car010",
+          "companyId": "cx007",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-05T10:00:00",
+          "arrivalTime": "2025-06-05T18:30:00",
+          "carName": "Xe Du Lịch Cúc Tùng",
+          "ticketPrice": 275000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.9,
+          "reviews": 201,
+          "ticketsAvailable": 8
+        },
+        {
+          "routeId": "r014",
+          "carId": "car101",
+          "companyId": "cx007",
+          "imgCar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s",
+          "departureTime": "2025-06-16T07:30:00",
+          "arrivalTime": "2025-06-17T15:30:00",
+          "carName": "Xe Du Lịch Hưng Long",
+          "ticketPrice": 240000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.3,
+          "reviews": 57,
+          "ticketsAvailable": 12
+        },
+        {
+          "routeId": "r018",
+          "carId": "car001",
+          "companyId": "cx007",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-18T10:00:00",
+          "arrivalTime": "2025-06-19T18:30:00",
+          "carName": "Xe Du Lịch Cúc Tùng",
+          "ticketPrice": 275000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.9,
+          "reviews": 201,
+          "ticketsAvailable": 8
+        },
+        {
+          "routeId": "r014",
+          "carId": "car002",
+          "companyId": "cx007",
+          "imgCar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s",
+          "departureTime": "2025-12-20T07:30:00",
+          "arrivalTime": "2025-06-21T15:30:00",
+          "carName": "Xe Du Lịch Hưng Long",
+          "ticketPrice": 240000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.3,
+          "reviews": 57,
+          "ticketsAvailable": 12
+        }
+      ]
+    },
+    {
+      "companyId": "cx008",
+      "name": "Nhà xe Đức Phát VIP",
+      "address": "Trụ sở chính: 95 Trần Thái Tông, P. Dịch Vọng, Q. Cầu Giấy, Hà Nội",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/07/NX-VINH-CHUNG-1.jpg",
+      "carList": [
+        {
+          "routeId": "r009",
+          "carId": "car102",
+          "companyId": "cx008",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-16T19:45:00",
+          "arrivalTime": "2025-06-18T03:15:00",
+          "carName": "Xe Du Lịch An Phát",
+          "ticketPrice": 180000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.0,
+          "reviews": 84,
+          "ticketsAvailable": 17
+        },
+        {
+          "routeId": "r003",
+          "carId": "car103",
+          "companyId": "cx008",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-28T08:00:00",
+          "arrivalTime": "2025-06-28T14:00:00",
+          "carName": "Xe Du Lịch Minh Đức",
+          "ticketPrice": 220000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.6,
+          "reviews": 73,
+          "ticketsAvailable": 14
+        },
+        {
+          "routeId": "r009",
+          "carId": "car104",
+          "companyId": "cx008",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-30T19:45:00",
+          "arrivalTime": "2025-07-01T03:15:00",
+          "carName": "Xe Cao Cấp An Phát",
+          "ticketPrice": 180000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.0,
+          "reviews": 84,
+          "ticketsAvailable": 17
+        },
+        {
+          "routeId": "r003",
+          "carId": "car105",
+          "companyId": "cx008",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-28T08:00:00",
+          "arrivalTime": "2025-06-29T14:00:00",
+          "carName": "Xe Giường Nằm Minh Đức",
+          "ticketPrice": 220000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.6,
+          "reviews": 73,
+          "ticketsAvailable": 14
+        }
+      ]
+    },
+    {
+      "companyId": "cx009",
+      "name": "Nhà xe Phương Trang Express",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r021",
+          "carId": "car104",
+           "companyId": "cx009",
+          "imgCar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s",
+          "departureTime": "2025-12-03T21:00:00",
+          "arrivalTime": "2025-12-04T05:00:00",
+          "carName": "Xe Du Lịch Phúc Lộc",
+          "ticketPrice": 195000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.1,
+          "reviews": 65,
+          "ticketsAvailable": 10
+        },
+        {
+          "routeId": "r018",
+          "carId": "car105",
+           "companyId": "cx009",
+          "imgCar": "https://baohagiang.vn/file/4028eaa4679b32c401679c0c74382a7e/4028eaa57d592b24017d5a5e979736bf/022022/image001_20220225063626.jpg",
+          "departureTime": "2025-06-30T06:00:00",
+          "arrivalTime": "2025-06-30T13:30:00",
+          "carName": "Xe Du Lịch Thành Công",
+          "ticketPrice": 275000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.8,
+          "reviews": 92,
+          "ticketsAvailable": 18
+        },
+        {
+          "routeId": "r099",
+          "carId": "car204",
+          "companyId": "cx009",
+          "imgCar": "https://xedulichvietnam.com/wp-content/uploads/2022/08/xe-vip-9-cho.jpg",
+          "departureTime": "2025-06-20T20:00:00",
+          "arrivalTime": "2025-06-20T04:15:00",
+          "carName": "Xe VIP Phúc Lộc",
+          "ticketPrice": 215000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.6,
+          "reviews": 121,
+          "ticketsAvailable": 9
+        },
+        {
+          "routeId": "r088",
+          "carId": "car205",
+          "companyId": "cx009",
+          "imgCar": "https://vexere.com/blog/wp-content/uploads/2023/05/xe-giuong-nam-limousine-1.jpg",
+          "departureTime": "2025-12-08T07:30:00",
+          "arrivalTime": "2025-12-08T14:00:00",
+          "carName": "Xe Giường Nằm Thành Công",
+          "ticketPrice": 285000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.9,
+          "reviews": 138,
+          "ticketsAvailable": 6
+        }
+      ]
+    },
+    {
+      "companyId": "cx0010",
+      "name": "Nhà xe Ánh Dương Limousine",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r002",
+          "carId": "car106",
+          "companyId": "cx0010",
+          "imgCar": "https://baohagiang.vn/file/4028eaa4679b32c401679c0c74382a7e/4028eaa57d592b24017d5a5e979736bf/022022/image001_20220225063626.jpg",
+          "departureTime": "2025-06-05T08:30:00",
+          "arrivalTime": "2025-06-05T16:00:00",
+          "carName": "Xe Du Lịch Đại Phát",
+          "ticketPrice": 260000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.4,
+          "reviews": 88,
+          "ticketsAvailable": 15
+        },
+        {
+          "routeId": "r007",
+          "carId": "car111",
+          "companyId": "cx0010",
+          "imgCar": "https://hoanghuyauto.com/wp-content/uploads/2024/11/xe-kim-long-99-24-giuong-hoan-toan-moi-1.jpg",
+          "departureTime": "2025-06-06T07:00:00",
+          "arrivalTime": "2025-06-06T13:30:00",
+          "carName": "Xe Du Lịch Limousine Hoàng Gia",
+          "ticketPrice": 290000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.9,
+          "reviews": 134,
+          "ticketsAvailable": 7
+        }
+      ]
+    },
+    {
+      "companyId": "cx0011",
+      "name": "Nhà xe Thiên An Travel",
+      "address": "Trụ sở chính: 95 Trần Thái Tông, P. Dịch Vọng, Q. Cầu Giấy, Hà Nội",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/07/NX-VINH-CHUNG-1.jpg",
+      "carList": [
+        {
+          "routeId": "r015",
+          "carId": "car112",
+          "companyId": "cx0011",
+          "imgCar": "https://cdnphoto.dantri.com.vn/60vCHXPXH5Qv79bWAdbqkSGdOn4=/2023/10/29/thanhbuoi-2-1698563962717.jpg",
+          "departureTime": "2025-06-07T09:00:00",
+          "arrivalTime": "2025-06-07T15:00:00",
+          "carName": "Xe Du Lịch Limousine Hưng Thịnh",
+          "ticketPrice": 300000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 5.0,
+          "reviews": 158,
+          "ticketsAvailable": 5
+        },
+        {
+          "routeId": "r011",
+          "carId": "car113",
+          "companyId": "cx0011",
+          "imgCar": "https://www.hyundaitracomeco.com/image/catalog/KIA%2022WC%202025/473736643_2580522895477244_5422148049256995332_n.jpg",
+          "departureTime": "2025-06-08T10:30:00",
+          "arrivalTime": "2025-06-08T17:00:00",
+          "carName": "Xe Du Lịch Limousine Mai Vàng",
+          "ticketPrice": 285000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.8,
+          "reviews": 121,
+          "ticketsAvailable": 10
+        },
+        {
+          "routeId": "r061",
+          "carId": "car214",
+          "companyId": "cx0011",
+          "imgCar": "https://vexere.com/blog/wp-content/uploads/2022/10/xe-limousine-sao-viet.jpg",
+          "departureTime": "2025-06-22T08:15:00",
+          "arrivalTime": "2025-06-22T13:45:00",
+          "carName": "Xe Limousine Sao Việt",
+          "ticketPrice": 295000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.7,
+          "reviews": 109,
+          "ticketsAvailable": 7
+        }
+      ]
+    },
+    {
+      "companyId": "cx0012",
+      "name": "Nhà xe Kim Ngân Limousine",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://uratravel.com/wp-content/uploads/2024/04/quang-tho.jpg",
+      "carList": [
+        {
+          "routeId": "r017",
+          "carId": "car114",
+          "companyId": "cx0012",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-09T11:00:00",
+          "arrivalTime": "2025-06-09T18:00:00",
+          "carName": "Xe Du Lịch Limousine Phúc An",
+          "ticketPrice": 295000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.6,
+          "reviews": 109,
+          "ticketsAvailable": 6
+        },
+        {
+          "routeId": "r020",
+          "carId": "car115",
+         "companyId": "cx0012",
+          "imgCar": "https://2.bp.blogspot.com/-iMUE9iIT98s/UsDwy8xesMI/AAAAAAAAAU0/SAMbo5Y91YE/s1600/Xe+giuong+nam+hyundai+universe.jpg",
+          "departureTime": "2025-06-10T08:00:00",
+          "arrivalTime": "2025-06-10T14:30:00",
+          "carName": "Xe Du Lịch Limousine Việt Nhật",
+          "ticketPrice": 300000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 5.0,
+          "reviews": 143,
+          "ticketsAvailable": 4
+        }
+      ]
+    },
+    {
+      "companyId": "cx0013",
+      "name": "Nhà xe Trường Sơn",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r003",
+          "carId": "car116",
+          "companyId": "cx0013",
+          "imgCar": "ttps://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+          "departureTime": "2025-06-11T06:00:00",
+          "arrivalTime": "2025-06-11T12:00:00",
+          "carName": "Xe Du Lịch Limousine An Phát",
+          "ticketPrice": 270000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.7,
+          "reviews": 98,
+          "ticketsAvailable": 8
+        },
+        {
+          "routeId": "r018",
+          "carId": "car117",
+          "companyId": "cx0013",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-12T13:00:00",
+          "arrivalTime": "2025-06-12T19:45:00",
+          "carName": "Xe Du Lịch Limousine Ngọc Bích",
+          "ticketPrice": 305000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.9,
+          "reviews": 125,
+          "ticketsAvailable": 3
+        }
+      ]
+    },
+    {
+      "companyId": "cx0014",
+      "name": "Nhà xe Hải Vân Limousine",
+      "address": "Trụ sở chính: 95 Trần Thái Tông, P. Dịch Vọng, Q. Cầu Giấy, Hà Nội",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/07/NX-VINH-CHUNG-1.jpg",
+      "carList": [
+        {
+          "routeId": "r005",
+          "carId": "car118",
+          "companyId": "cx0014",
+          "imgCar": "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+          "departureTime": "2025-06-12T15:30:00",
+          "arrivalTime": "2025-06-12T22:00:00",
+          "carName": "Xe Du Lịch Limousine Minh Long",
+          "ticketPrice": 290000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.8,
+          "reviews": 112,
+          "ticketsAvailable": 6
+        },
+        {
+          "routeId": "r012",
+          "carId": "car119",
+          "companyId": "cx0014",
+          "imgCar": "https://cdn.oto360.net/images/car/hyundai/Exito.webp",
+          "departureTime": "2025-06-22T07:45:00",
+          "arrivalTime": "2025-06-22T14:10:00",
+          "carName": "Xe Du Lịch Limousine Việt An",
+          "ticketPrice": 310000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 5.0,
+          "reviews": 140,
+          "ticketsAvailable": 9
+        }
+      ]
+    },
+    {
+      "companyId": "cx0015",
+      "name": "Nhà xe Quốc Cường",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r021",
+          "carId": "car120",
+          "companyId": "cx0015",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-22T05:00:00",
+          "arrivalTime": "2025-06-22T11:30:00",
+          "carName": "Xe Du Lịch Limousine Thiên Tân",
+          "ticketPrice": 280000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.6,
+          "reviews": 91,
+          "ticketsAvailable": 12
+        },
+        {
+          "routeId": "r002",
+          "carId": "car002",
+          "companyId": "cx0015",
+          "imgCar": "https://cdn.oto360.net/images/car/hyundai/Exito.webp",
+          "departureTime": "2025-06-20T21:00:00",
+          "arrivalTime": "2025-06-20T11:00:00",
+          "carName": "Anh Huy Travel",
+          "ticketPrice": 150000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.5,
+          "reviews": 100,
+          "ticketsAvailable": 20
+        }
+      ]
+    },
+    {
+      "companyId": "cx0016",
+      "name": "Nhà xe Bảo Ngọc Limousine",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r007",
+          "carId": "car121",
+          "companyId": "cx0016",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-22T06:00:00",
+          "arrivalTime": "2025-06-22T13:15:00",
+          "carName": "Xe Du Lịch Limousine Hùng Cường",
+          "ticketPrice": 295000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.8,
+          "reviews": 104,
+          "ticketsAvailable": 7
+        },
+        {
+          "routeId": "r014",
+          "carId": "car122",
+          "companyId": "cx0016",
+          "imgCar": "https://hyundaithudo.com.vn/uploads/images/cars/Kia%20Granbird%20(6).jpg",
+          "departureTime": "2025-06-23T10:30:00",
+          "arrivalTime": "2025-06-23T17:00:00",
+          "carName": "Xe Du Lịch Limousine Đại Phát",
+          "ticketPrice": 300000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.9,
+          "reviews": 133,
+          "ticketsAvailable": 10
+        }
+      ]
+    },
+    {
+      "companyId": "cx0017",
+      "name": "Nhà xe Thanh Bình",
+      "address": "Trụ sở chính: 95 Trần Thái Tông, P. Dịch Vọng, Q. Cầu Giấy, Hà Nội",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/07/NX-VINH-CHUNG-1.jpg",
+      "carList": [
+        {
+          "routeId": "r016",
+          "carId": "car123",
+          "companyId": "cx0017",
+          "imgCar": "https://hyundaithudo.com.vn/uploads/images/cars/Kia%20Granbird%20(6).jpg",
+          "departureTime": "2025-06-24T08:15:00",
+          "arrivalTime": "2025-06-24T14:45:00",
+          "carName": "Xe Du Lịch Limousine Kim Long",
+          "ticketPrice": 275000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.7,
+          "reviews": 95,
+          "ticketsAvailable": 11
+        },
+        {
+          "routeId": "r009",
+          "carId": "car124",
+          "companyId": "cx0017",
+          "imgCar": "https://media-cdn-v2.laodong.vn/storage/newsportal/2023/6/30/1211218/Large-Double-Decker-.jpg",
+          "departureTime": "2025-06-25T14:00:00",
+          "arrivalTime": "2025-06-25T20:30:00",
+          "carName": "Xe Du Lịch Limousine Trường Giang",
+          "ticketPrice": 290000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.6,
+          "reviews": 89,
+          "ticketsAvailable": 5
+        }
+      ]
+    },
+    {
+      "companyId": "cx0018",
+      "name": "Nhà xe Sơn Tùng Limousine",
+      "address": "Trụ sở chính: 344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "phone": "0987654321",
+      "email": "contact@saigonexpress.vn",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+      "carList": [
+        {
+          "routeId": "r020",
+          "carId": "car125",
+          "companyId": "cx0018",
+          "imgCar": "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+          "departureTime": "2025-06-27T06:30:00",
+          "arrivalTime": "2025-06-27T13:00:00",
+          "carName": "Xe Du Lịch Limousine Thiên Long",
+          "ticketPrice": 285000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.8,
+          "reviews": 120,
+          "ticketsAvailable": 6
+        },
+        {
+          "routeId": "r003",
+          "carId": "car002",
+          "companyId": "cx0018",
+          "imgCar": "https://media-cdn-v2.laodong.vn/storage/newsportal/2023/6/30/1211218/Large-Double-Decker-.jpg",
+          "departureTime": "2025-06-12T21:00:00",
+          "arrivalTime": "2025-06-12T11:00:00",
+          "carName": "Anh Huy Travel",
+          "ticketPrice": 150000,
+          "img_car": [
+            "https://vivutoday.com/wp-content/uploads/2024/06/nha-xe-tai-phat-sai-gon-binh-dinh.jpg",
+            "https://bizweb.dktcdn.net/100/514/927/products/xe-limousine-7-cho-phan-van-travel.webp?v=1739520361267",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5W9VkD-mH9kOs_ff8OG2BHzfZDH4G8MnPVg&s"
+          ],
+          "stars": 4.5,
+          "reviews": 100,
+          "ticketsAvailable": 20
+        }
+      ]
+    }
+  ]
+}

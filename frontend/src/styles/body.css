@@ -1,0 +1,265 @@
+﻿* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif !important;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.title h1 {
+  border-left: 5px solid #ffa901;
+  padding-left: 15px;
+  font-size: 32px;
+  color: #000000;
+  animation: typing 2s steps(20) forwards;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.child-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  animation: appear 1s ease-in-out forwards;
+}
+
+.page {
+  width: 270px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.page:hover {
+  transform: translateY(-5px);
+}
+
+.page img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.title_car {
+  /* text-align: center; */
+  padding: 0 15px;
+  font-size: 18px;
+  font-weight: 700;
+  animation: typing 2s steps(20) forwards;
+  color: #000000;
+  animation: scrollText 8s linear infinite;
+}
+
+.title_car:hover {
+  animation-play-state: paused;
+}
+
+.flex-map {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 15px;
+}
+
+.flex-map .fa-solid {
+  color: #3d54a5;
+  margin-top: 4px;
+}
+
+.flex-map p {
+  font-size: 14px;
+  line-height: 1;
+  margin: 0;
+  color: #333333;
+  font-family: Segoe UI;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* Số dòng tối đa */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+#btn {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer_container_main {
+  max-width: 1100px;
+  max-height: 64px;
+  font-size: 20px;
+  padding-left: 20px;
+}
+
+.circle {
+  font-size: 14px;
+  border: 3px solid #000000;
+  color: #000000;
+  border-radius: 99px;
+  /* width: 32px;    */
+  height: 32px;
+  padding: 2px 9.44px 2px 9.37px;
+  min-width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.circle:hover,
+.circle.currentPage {
+  background-color: #1295db;
+  color: #fff;
+  border: none;
+}
+
+@media (min-width: 769px) and (max-width: 1440px) {
+  .child-content:nth-child(1) .page {
+    max-width: 260px;
+    min-height: 286px;
+  }
+  .child-content:nth-child(2) .page {
+    max-width: 260px;
+    min-height: 278px;
+  }
+
+  .footer_container_main {
+    /* max-height: none; */
+    margin-bottom: 80px;
+  }
+
+  .page img {
+    width: 100%;
+    max-width: 260px;
+    height: 170px;
+    display: inline;
+    object-fit: fill;
+  }
+
+  .flex-map p {
+    font-size: 12px;
+  }
+  .flex-map i {
+    font-size: 13.5px;
+  }
+
+  .title_car {
+    margin-top: 8px;
+  }
+
+  .child-content {
+    /* justify-content: space-evenly; */
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    flex: 1 2 45%;
+    max-width: 358px;
+    max-height: 262px;
+  }
+
+  .footer_container_main {
+    /* max-height: none; */
+    margin-bottom: 64px;
+  }
+
+  .page img {
+    width: 100%;
+    max-width: 358px;
+    height: 170px;
+    display: inline;
+  }
+
+  .child-content {
+    justify-content: space-evenly;
+    gap: 15px;
+  }
+}
+
+@media only screen and (max-width: 766px) {
+  .page {
+    flex: 1 2 100%;
+    height: 286px;
+  }
+
+  .footer_container_main {
+    max-height: none;
+    margin-bottom: 48px;
+  }
+
+  .child-content {
+    justify-content: space-evenly;
+    gap: 15px;
+  }
+  .title_car {
+    padding: 0 10px;
+    font-size: 18px;
+  }
+  .page img {
+    width: 100%;
+    max-width: 358px;
+    height: 170px;
+    display: inline;
+  }
+  .container {
+    padding: 0 15px;
+  }
+}
+/* animation */
+/* xuất hiẹn từ trái qua của page */
+@keyframes appear {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes scrollText {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Hiệu ứng xuất hiện từ dưới lên */
+
+@keyframes typing {
+  from {
+    opacity: 0;
+    transform: translateY(20px); /* Hiệu ứng xuất hiện từ dưới lên */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

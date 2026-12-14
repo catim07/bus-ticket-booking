@@ -1,0 +1,383 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@media screen  and (min-width: 768px) {
+  .wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container {
+    margin: 30px 0px;
+    width: 1440px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .form-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .form-title {
+    width: 238px;
+    height: 32px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #0071b7;
+  }
+
+  .form-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .input-field {
+    width: 353px;
+    height: 40px;
+    border-radius: 4px;
+    padding: 14px;
+    border: 1px solid #dddddd;
+  }
+
+
+  .submit-button {
+    background-color: #0071b7;
+    color: white;
+    border: none;
+    font-family: "Segoe UI";
+    font-size: 14px;
+    line-height: 20px;
+    padding: 10px;
+    border-radius: 4px;
+    width: 353px;
+    height: 40px;
+  }
+
+  .note-box {
+    width: 353px;
+    height: 132px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #eeeeee;
+    text-align: center;
+    gap: 4px;
+    justify-content: center;
+  }
+
+  .note-title {
+    font-family: "Segoe UI";
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .note-text {
+    font-family: "Segoe UI";
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    vertical-align: middle;
+  }
+
+  .note-bold {
+    font-weight: 700;
+    font-family: "Segoe UI";
+  }
+
+  .info-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .info-banner {
+    width: 727px;
+    height: 40px;
+    background-color: #dff0d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3c763d;
+    font-family: "Segoe UI";
+    font-size: 14.77px;
+  }
+
+  .info-image {
+    width: 727px;
+    height: 242px;
+  }
+}
+
+@media screen and (min-width: 391px) and (max-width: 768px) {
+  .wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container {
+    width: 768px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px 0px 0px;
+    box-sizing: border-box;
+    margin: 30px 0px;
+    gap: 15px;
+  }
+
+  .form-box {
+    width: 324px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .form-title {
+    width: 199px;
+    height: auto;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #0071b7;
+    text-align: center;
+  }
+
+  .form-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+    width: 232px;
+    align-items: center;
+  }
+
+  .input-field {
+    width: 232px;
+    max-width: 300px;
+    height: 40px;
+    border-radius: 4px;
+    padding: 14px;
+    border: 1px solid #dddddd;
+  }
+
+  .submit-button {
+    background-color: #0071b7;
+    color: white;
+    border: none;
+    font-family: "Segoe UI";
+    font-size: 13px;
+    line-height: 20px;
+    padding: 8px;
+    border-radius: 4px;
+    width: 232px;
+    height: 40px;
+  }
+
+  .note-box {
+    width: 232px;
+    height: 128px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #eeeeee;
+    text-align: center;
+    gap: 4px;
+    justify-content: center;
+    color: #333333;
+    padding: 16px;
+  }
+
+  .note-title {
+    font-family: 'Segoe UI';
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .note-text {
+    font-family: 'Segoe UI';
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    vertical-align: middle;
+  }
+
+  .note-bold {
+    font-size: 12px;
+    font-weight: 700;
+    font-family: 'Segoe UI';
+  }
+
+  .info-box {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .info-banner {
+    width: 484px;
+    max-width: 100%;
+    height: 40px;
+    background-color: #dff0d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3c763d;
+    font-family: "Segoe UI";
+    font-size: 13.5px;
+    text-align: center;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .info-image {
+  width: 100%;
+  max-width: 484px;
+  height: 253px; /* hoặc auto nếu muốn co cả chiều cao */
+  object-fit: cover;
+  object-position: -180px 0px;
+}
+
+}
+
+@media screen and (max-width: 390px) {
+  .wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container {
+    width: 100%;
+    display: flex;
+    flex-direction: column; /* xếp dọc */
+    gap: 20px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    align-items: center;
+    margin: 30px 0px;
+  }
+
+  .form-box,
+  .info-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .form-title {
+    width: 199px;
+    height: 24px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #0071b7;
+    text-align: center;
+  }
+
+  .form-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    width: 100%;
+    align-items: center;
+  }
+
+  .input-field {
+    width: 358px; /* full width */
+    height: 40px;
+    border-radius: 4px;
+    padding: 12px;
+    border: 1px solid #dddddd;
+  }
+
+  .submit-button {
+    background-color: #0071b7;
+    color: white;
+    border: none;
+    font-family: "Segoe UI";
+    font-size: 13px;
+    line-height: 20px;
+    padding: 8px;
+    border-radius: 4px;
+    width: 358px;
+    height: 40px;
+  }
+
+  .note-box {
+    width: 358px;
+    height: 112px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #eeeeee;
+    text-align: center;
+    gap: 4px;
+    justify-content: center;
+  }
+
+  .note-title {
+    font-family: "Segoe UI";
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .note-text {
+    font-family: "Segoe UI";
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 18px;
+    vertical-align: middle;
+  }
+
+  .note-bold {
+    font-weight: 700;
+    font-family: "Segoe UI";
+  }
+
+  .info-box {
+    gap: 20px; /* khoảng cách ảnh và chữ là 10px */
+  }
+
+  .info-banner {
+    width: 358px;
+    height: 40px;
+    background-color: #dff0d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3c763d;
+    font-family: "Segoe UI";
+    font-size: 14.77px;
+    text-align: center;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .info-image {
+    width: 358px;
+    height: 253px;
+    object-fit: cover;
+    object-position: -200px 0px;
+  }
+}
+

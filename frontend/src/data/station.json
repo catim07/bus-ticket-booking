@@ -1,0 +1,180 @@
+{
+  "stations": [
+    {
+      "id": "st001",
+      "name": "Bến Xe Miền Đông",
+      "address": "292 Đinh Bộ Lĩnh, Bình Thạnh, TP.HCM",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/02/BX-MIEN-DONG.jpg",
+      "busCompaniesID": [{ "id": "cx001" }],
+      "quote": "Đôi nét về bến xe Miền Đông - Sài Gòn..."
+    },
+    {
+      "id": "st002",
+      "name": "Bến Xe Miền Tây",
+      "address": "395 Kinh Dương Vương, Q. Bình Tân, TP.HCM",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/12/bén.jpg",
+      "busCompaniesID": [{ "id": "cx002" }, { "id": "cx003" }],
+      "quote": "Tổng quan về bến xe Miền Tây và một số tuyến đường xe chạy..."
+    },
+    {
+      "id": "st003",
+      "name": "Bến Xe An Sương",
+      "address": "QL22, Bà Điểm, Hóc Môn, TP.HCM",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/07/BX-AN-SUONG-2.jpg",
+      "busCompaniesID": [{ "id": "cx004" }],
+      "quote": "Giới thiệu tổng quan về bến xe An Sương..."
+    },
+    {
+      "id": "st004",
+      "name": "Bến Xe Miền Trung",
+      "address": "25 Nguyễn Hữu Thọ, Đà Nẵng",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ87hLuK82mwQBWafGCWloAhwpO3qbDQl7gKg&s",
+      "busCompaniesID": [{ "id": "cx005" }],
+      "quote": "Hà Nội có nghĩa là được bao quanh bởi các con sông, tên gọi này..."
+    },
+    {
+      "id": "st005",
+      "name": "Bến Xe Gia Lâm",
+      "address": "9 Ngô Gia Khảm, Long Biên, Hà Nội",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/12/BX-GIA-LAM-6-1.jpg",
+      "busCompaniesID": [{ "id": "cx006" }],
+      "quote": "Hà Nội có nghĩa là được bao quanh bởi các con sông, tên gọi này..."
+    },
+    {
+      "id": "st006",
+      "name": "Bến Xe Mỹ Đình",
+      "address": "20 Phạm Hùng, Nam Từ Liêm, Hà Nội",
+      "img": "https://ik.imagekit.io/tvlk/blog/2024/06/ben-xe-my-dinh-1.png?tr=q-70,c-at_max,w-500,h-300,dpr-2",
+      "busCompaniesID": [{ "id": "cx007" }],
+      "quote": "Hà Nội có nghĩa là được bao quanh bởi các con sông, tên gọi này..."
+    },
+    {
+      "id": "st007",
+      "name": "Bến Xe Nước Ngầm",
+      "address": "1 Ngọc Hồi, Hoàng Mai, Hà Nội",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/11/bx-nuoc-ngam-1.jpg",
+      "busCompaniesID": [{ "id": "cx008" }],
+      "quote": "Tổng hợp thông tin về bến xe Nước Ngầm Hà Nội cùng tuyến đường, giá..."
+    },
+    {
+      "id": "st008",
+      "name": "Bến Xe Cần Thơ",
+      "address": "397A QL91B, P. An Bình, Q. Ninh Kiều, Cần Thơ",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/11/BX-CAN-THO-MOI-1.jpg",
+      "busCompaniesID": [{ "id": "cx009" }],
+      "quote": "Tìm hiểu các bến xe tại Cần Thơ..."
+    },
+    {
+      "id": "st009",
+      "name": "Bến Xe Vũng Tàu",
+      "address": "192 Nam Kỳ Khởi Nghĩa, Vũng Tàu",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/01/BX-TP-VUNG-TAU-1.jpg",
+      "busCompaniesID": [{ "id": "cx010" }],
+      "quote": "Tổng hợp 5 bến xe Vũng Tàu và thông tin lịch trình, nhà xe đi..."
+    },
+    {
+      "id": "st010",
+      "name": "Bến Xe Biên Hòa",
+      "address": "12 Nguyễn Ái Quốc, Biên Hòa, Đồng Nai",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/11/DAI-DIEN-1.1.png",
+      "busCompaniesID": [{ "id": "cx011" }],
+      "quote": "Thông tin về các bến xe Điện Biên và tuyến đường xe đi từ bến...."
+    },
+    {
+      "id": "st011",
+      "name": "Bến Xe Đà Lạt",
+      "address": "1 Tô Hiến Thành, Đà Lạt",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/08/BX-DA-LAT-2.jpg",
+      "busCompaniesID": [{ "id": "cx012" }],
+      "quote": "Các bến xe tại Đà Lạt, Lâm Đồng..."
+    },
+    {
+      "id": "st012",
+      "name": "Bến Xe Nha Trang",
+      "address": "23 Thái Nguyên, Nha Trang",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/12/BX-NHA-TRANG-NÈN.jpg",
+      "busCompaniesID": [{ "id": "cx013" }],
+      "quote": "Các bến xe Nha Trang và một số tuyến đường xe chạy..."
+    },
+    {
+      "id": "st013",
+      "name": "Bến Xe Huế",
+      "address": "24 Nguyễn Trãi, TP. Huế",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/09/BX-HUE-2.jpg",
+      "busCompaniesID": [{ "id": "cx014" }],
+      "quote": "Các bến xe tại Huế..."
+    },
+    {
+      "id": "st014",
+      "name": "Bến Xe Quảng Ngãi",
+      "address": "Đường Nguyễn Chí Thanh, TP. Quảng Ngãi",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/10/BEN-XE-QUANG-NGAI-DAI-DIEN.jpg",
+      "busCompaniesID": [{ "id": "cx015" }],
+      "quote": "Bến xe Quảng Ngãi: Địa chỉ, lịch trình các tuyến xe khách đi tại bến..."
+    },
+    {
+      "id": "st015",
+      "name": "Bến Xe Quy Nhơn",
+      "address": "Ngô Mây, TP. Quy Nhơn, Bình Định",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/12/BX-QUY-NHON-1.png",
+      "busCompaniesID": [{ "id": "cx016" }],
+      "quote": "Giới thiệu về bến xe Quy Nhơn Bình Định...."
+    },
+    {
+      "id": "st016",
+      "name": "Bến Xe Buôn Ma Thuột",
+      "address": "Nguyễn Tất Thành, TP. Buôn Ma Thuột",
+      "img": "https://motortrip.vn/wp-content/uploads/2024/12/Ben-Xe-Buon-Ma-Thuot-9.jpg",
+      "busCompaniesID": [{ "id": "cx017" }],
+      "quote": "Bến xe Quảng Ngãi: Địa chỉ, lịch trình các tuyến xe khách đi tại bến..."
+    },
+    {
+      "id": "st017",
+      "name": "Bến Xe Phan Thiết",
+      "address": "Nguyễn Hội, TP. Phan Thiết",
+      "img": "phan_thiet_station.jpg",
+      "busCompaniesID": [{ "id": "cx018" }],
+      "quote": "Bến xe Buôn Ma Thuột: Địa chỉ, lịch trình các tuyến xe khách đi tại bến..."
+    },
+    {
+      "id": "st018",
+      "name": "Bến Xe Hà Tĩnh",
+      "address": "Trần Phú, TP. Hà Tĩnh",
+      "img": "https://motortrip.vn/wp-content/uploads/2024/12/Ben-xe-Ha-Tinh-9.jpg",
+      "busCompaniesID": [{ "id": "cx019" }],
+      "quote": "Bến xe Hà Tĩnh: Địa chỉ, lịch trình các tuyến xe khách đi tại bến..."
+    },
+    {
+      "id": "st019",
+      "name": "Bến Xe Nam Định",
+      "address": "Điện Biên, TP. Nam Định",
+      "img": "https://dixekhach.com/wp-content/uploads/2024/05/svh1491274907.jpg",
+      "busCompaniesID": [{ "id": "cx020" }],
+      "quote": "Bến xe Nam Định: Địa chỉ, lịch trình các tuyến xe khách đi tại bến..."
+    },
+    {
+      "id": "st020",
+      "name": "Bến Xe Hải Phòng",
+      "address": "385 Tôn Đức Thắng, Hải Phòng",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/11/VINH-NIEM.jpg",
+      "busCompaniesID": [{ "id": "cx021" }],
+      "quote": "Các bến xe ở Hải Phòng, thông tin, địa chỉ, tuyến xe ..."
+    },
+    {
+      "id": "st021",
+      "name": "Bến Xe Bắc Giang",
+      "address": "Đường Lê Lợi, TP. Bắc Giang",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/08/BX-BAC-GIANG-CONG-VAO.png",
+      "busCompaniesID": [{ "id": "cx022" }],
+      "quote": "Các bến xe tại Bắc Giang..."
+    },
+    {
+      "id": "st022",
+      "name": "Bến Xe Lào Cai",
+      "address": "Nguyễn Huệ, TP. Lào Cai",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/12/BX-TRUNG-TAM-LAO-CAI.jpg",
+      "busCompaniesID": [{ "id": "cx023" }],
+      "quote": "Tổng quan các bến xe ở Lào Cai và một số tuyến đường phổ biến..."
+    }
+  ]
+}

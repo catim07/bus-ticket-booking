@@ -1,0 +1,259 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  display: flex;
+  height: fit-content;
+  background-color: #f9fafb;
+}
+
+.sidebar {
+    width: 240px;
+    background-color: #0f172a;
+    color: white;
+    min-height: 100vh;
+    padding: 1.5rem 1rem;
+}
+
+.sidebar h2 {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sidebar-menu li {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    transition:
+        background 0.3s,
+        color 0.3s;
+    cursor: pointer;
+    color: #cbd5e1;
+}
+
+.sidebar-menu li .icon {
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+.sidebar-menu li:hover {
+    background-color: #1e293b;
+    color: #60a5fa;
+}
+
+.sidebar-menu a {
+    color: #e5e7eb;
+    text-decoration: none;
+}
+
+/* mainContainer */
+.main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.page-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn{
+  color: white;
+}
+
+.add-Btn{
+    background-color: #3b82f6;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    width: fit-content;
+    padding: 10px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.add-Btn:hover {
+  background-color: #2563eb;
+  transform: scale(1.05); /* phóng to 5% */
+}
+
+.add-Btn:active {
+  background-color: #1d4ed8;
+  transform: scale(0.98); /* hơi thu nhỏ khi nhấn */
+}
+
+.add-Btn:focus {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+  transform: scale(1.05);
+}
+
+.table-container {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th,
+td {
+  height: 100%;
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+td>img{
+  width: 100px;
+}
+
+.btnBox{
+  display: flex;
+  gap: 15px;
+}
+
+.btnBox i{
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btnBox i:hover{
+  cursor: pointer;
+  transform: scale(1.5);
+}
+
+.description{
+  max-width: 600px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  color: #374151;
+}
+
+.fa-screwdriver-wrench{
+  color:#60a5fa;
+}
+
+.fa-trash{
+  color: red;
+}
+
+/* popup Form */
+.addForm_Container{
+    position: absolute;
+    top: 0px;
+    left: 33%;
+    display: none;
+    flex-direction: column;
+    border: 1px solid black;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 5px;
+    padding: 10px;
+    gap: 10px;
+    width: 33%;
+    z-index: 101;
+}
+.formBD{
+    display: flex;
+    flex-direction: column;
+}
+.formNav{
+    border-bottom: 1px solid gray;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.formFooter{
+    display: flex;
+    gap: 1vw;
+    border-top: 1px solid gray;
+    padding: 10px 0px;
+    justify-content: end;
+}
+
+#editbtn{
+    border: none;
+    color: #007bff;
+    background-color: white;
+}
+#deletebtn{
+    border: none;
+    color: red;
+    background-color: white;
+}
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 100;
+}
+
+/* searchBar */
+.searchBar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 10px;
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.searchBar i {
+  color: #6b7280; /* xám */
+  margin-right: 8px;
+  font-size: 1rem;
+}
+
+.searchInput {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 1rem;
+  background: transparent;
+}
+
+/* phan trang */
+.pagination {
+  display: flex;
+  justify-content: center;
+  padding-left: 0;
+  list-style: none;
+}

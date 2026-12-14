@@ -1,0 +1,118 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #f9fafb;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  background-color: #0f172a;
+  color: white;
+  height: 100vh;
+  padding: 1.5rem 1rem;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.sidebar h2 {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  transition: background 0.3s, color 0.3s;
+  cursor: pointer;
+  color: #cbd5e1;
+}
+
+.sidebar-menu li .icon {
+  margin-right: 10px;
+  font-size: 1.1rem;
+}
+
+.sidebar-menu li:hover {
+  background-color: #1e293b;
+  color: #60a5fa;
+}
+
+/* MAIN CONTENT */
+.main {
+  margin-left: 240px; /* khớp với width của sidebar */
+  padding: 2rem;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.page-title {
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.table-container {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  color: #374151;
+}
+
+.status {
+  padding: 0.35rem 0.75rem;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+a {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.imge {
+  height: 100px;
+  width: 150px;
+}
+

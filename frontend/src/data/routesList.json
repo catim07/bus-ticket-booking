@@ -1,0 +1,158 @@
+{
+  "routesList": [
+    {
+      "routeId": "r001",
+      "departurePoint": "Sài Gòn",
+      "arrivalPoint": "Vũng Tàu",
+      "routeImg": "https://vivutoday.com/wp-content/uploads/2023/08/tuyen-sai-gon-vung-tau.webp",
+      "price": 250000
+    },
+    {
+      "routeId": "r002",
+      "departurePoint": "Sài Gòn",
+      "arrivalPoint": "Mũi Né",
+      "routeImg": "https://vivutoday.com/wp-content/uploads/2023/08/tuyen-sai-gon-mui-ne.webp",
+      "price": 120000
+    },
+    {
+      "routeId": "r003",
+      "departurePoint": "Sài Gòn",
+      "arrivalPoint": "Nha Trang",
+      "routeImg": "https://vivutoday.com/wp-content/uploads/2023/08/tuyen-sai-gon-nha-trang.webp",
+      "price": 220000
+    },
+    {
+      "routeId": "r004",
+      "departurePoint": "Sài Gòn",
+      "arrivalPoint": "Đà Lạt",
+      "routeImg": "https://vivutoday.com/wp-content/uploads/2023/08/tuyen-nha-trang-da-lat.webp",
+      "price": 150000
+    },
+    {
+      "routeId": "r005",
+      "departurePoint": "Bình Dương",
+      "arrivalPoint": "Cần Thơ",
+      "routeImg": "https://vivutoday.com/wp-content/uploads/2023/08/tuyen-binh-duong-can-tho.webp",
+      "price": 180000
+    },
+    {
+      "routeId": "r006",
+      "departurePoint": "Sài Gòn",
+      "arrivalPoint": "Bình Thuận",
+      "routeImg": "https://vivutoday.com/wp-content/uploads/2023/08/tuyen-sai-gon-binh-thuan.webp",
+      "price": 100000
+    },
+    {
+      "routeId": "r007",
+      "departurePoint": "Sài Gòn",
+      "arrivalPoint": "Bình định",
+      "routeImg": "https://vivutoday.com/wp-content/uploads/2023/08/tuyen-sai-gon-binh-dinh.webp",
+      "price": 130000
+    },
+    {
+      "routeId": "r008",
+      "departurePoint": "Đà Nẵng",
+      "arrivalPoint": "Qui Nhơn",
+      "routeImg": "https://vivutoday.com/wp-content/uploads/2023/08/tuyen-da-nang-quy-nhon.webp",
+      "price": 100000
+    },
+    {
+      "routeId": "r009",
+      "departurePoint": "Buôn Ma Thuột",
+      "arrivalPoint": "Đà Lạt",
+      "routeImg": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcakffgAEJPqU4AQN36gOqvUo312HyHdz25gZWyzNlZxFsSw82kM7xnQU5iI9e6VHMWXGokyjtEdODzNCkMUktfKD1abIJ57SJ3MrACunkCfFuCuuTCef3ZIVxoUW7z4CgSz9Ah9Yz0pL0K5WL1AmgMw-cS?key=fLCBXt7x9kFJUixxUbPWNA",
+      "price": 110000
+    },
+    {
+      "routeId": "r010",
+      "departurePoint": "Huế",
+      "arrivalPoint": "Quảng Trị",
+      "routeImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwAb6S0O09vpytAqYdhR1QruaGIMIf3ldUdg&s",
+      "price": 90000
+    },
+    {
+      "routeId": "r011",
+      "departurePoint": "Cần Thơ",
+      "arrivalPoint": "An Giang",
+      "routeImg": "https://nguyenduytravel.vn/file_upload/nguyenduytravel.vn/images/z6307588026245_047900dca19a238edf4c8bd4033f0a98.jpg",
+      "price": 100000
+    },
+    {
+      "routeId": "r012",
+      "departurePoint": "Hà Tĩnh",
+      "arrivalPoint": "Hà Nội",
+      "routeImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI2rknCjo0fFrrgpDov9_HeMemEgcW5OzRWQ&s",
+      "price": 160000
+    },
+    {
+      "routeId": "r013",
+      "departurePoint": "Nam Định",
+      "arrivalPoint": "Hà Nội",
+      "routeImg": "https://motogo.vn/wp-content/uploads/2023/03/xe-limousine-ha-noi-nam-dinh-5.jpg",
+      "price": 80000
+    },
+    {
+      "routeId": "r014",
+      "departurePoint": "Đà Lạt",
+      "arrivalPoint": "Phan Thiết",
+      "routeImg": "https://media.loveitopcdn.com/6054/xe-khach-an-phu-da-lat-mui-ne.jpg",
+      "price": 120000
+    },
+    {
+      "routeId": "r015",
+      "departurePoint": "Sài Gòn",
+      "arrivalPoint": "Buôn Ma Thuột",
+      "routeImg": "https://motogo.vn/wp-content/uploads/2022/08/xe-khach-sai-gon-buon-ma-thuot-1-1-1.jpg",
+      "price": 200000
+    },
+    {
+      "routeId": "r016",
+      "departurePoint": "Vũng Tàu",
+      "arrivalPoint": "Long Khánh",
+      "routeImg": "https://motortrip.vn/wp-content/uploads/2024/12/Ben-xe-Long-Khanh-2.jpg",
+      "price": 90000
+    },
+    {
+      "routeId": "r017",
+      "departurePoint": "Nha Trang",
+      "arrivalPoint": "Phú Yên",
+      "routeImg": "https://motortrip.vn/wp-content/uploads/2021/11/xe-limousine-nha-trang-tuy-hoa-phu-yen-5-4.jpg",
+      "price": 100000
+    },
+    {
+      "routeId": "r018",
+      "departurePoint": "Gia Lai",
+      "arrivalPoint": "Kon Tum",
+      "routeImg": "https://xekhachvietnam.vn/wp-content/uploads/2024/12/gia-lai-Kon-tum-319x150.jpg",
+      "price": 90000
+    },
+    {
+      "routeId": "r019",
+      "departurePoint": "Hải Phòng",
+      "arrivalPoint": "Nam Định",
+      "routeImg": "https://motogo.vn/wp-content/uploads/2022/05/xe-hai-phong-nam-dinh-12.jpg",
+      "price": 100000
+    },
+    {
+      "routeId": "r020",
+      "departurePoint": "Hà Nội",
+      "arrivalPoint": "Bắc Giang",
+      "routeImg": "https://topbacgiangaz.com/wp-content/uploads/2023/10/xe-my-dinh-bac-giang-3.jpg",
+      "price": 70000
+    },
+    {
+      "routeId": "r021",
+      "departurePoint": "Phan Rang",
+      "arrivalPoint": "Nha Trang",
+      "routeImg": "https://motogo.vn/wp-content/uploads/2022/08/xe-sai-gon-phan-rang-19-1.jpg",
+      "price": 80000
+    },
+    {
+      "routeId": "r022",
+      "departurePoint": "Tây Ninh",
+      "arrivalPoint": "Sài Gòn",
+      "routeImg": "https://motortrip.vn/wp-content/uploads/2021/10/xe-khach-sai-gon-tay-ninh-1.jpg",
+      "price": 100000
+    }
+  ]
+}

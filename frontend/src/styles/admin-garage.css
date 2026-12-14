@@ -1,0 +1,270 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  display: flex;
+  background-color: #f9fafb;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background-color: #0f172a;
+  color: white;
+  height: 100vh;
+  padding: 1.5rem 1rem;
+  position: sticky;
+  top: 0;
+}
+
+.sidebar h2 {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  transition: background 0.3s, color 0.3s;
+  cursor: pointer;
+  color: #cbd5e1;
+}
+
+.sidebar-menu li .icon {
+  margin-right: 10px;
+  font-size: 1.1rem;
+}
+
+.sidebar-menu li:hover {
+  background-color: #1e293b;
+  color: #60a5fa;
+}
+
+/* MAIN CONTENT */
+.main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.page-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.table-container {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  color: #374151;
+}
+
+.status {
+  padding: 0.35rem 0.75rem;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.confirmed {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+a {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.container_box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+
+.search_box {
+  width: 80%;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px,
+    rgba(6, 24, 44, 0.65) 0px 4px 6px -1px,
+    rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* === Table Container === */
+.table_container {
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  width: 90%;
+  overflow-x: auto;
+}
+
+/* === Table Style === */
+.table_container table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 0.95rem;
+}
+
+thead.table-dark th {
+  background-color: #1e293b !important;
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 12px;
+}
+
+tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+th,
+td {
+  padding: 14px 12px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+/* === Hình ảnh trong bảng === */
+td img {
+  max-height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  max-width: 100px;
+}
+
+/* === Nút hành động === */
+#editbtn,
+#deletebtn {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 1.2rem;
+  margin: 0 5px;
+  transition: transform 0.2s, color 0.2s;
+}
+
+#editbtn {
+  color: #0d6efd;
+}
+
+#deletebtn {
+  color: #dc3545;
+}
+
+#editbtn:hover,
+#deletebtn:hover {
+  transform: scale(1.2);
+}
+
+td:nth-child(6),
+td:nth-child(7) {
+  font-weight: 600;
+  color: #1e40af;
+}
+
+#pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.form_container {
+  width: 100%;
+  height: 100vh;
+  z-index: 100;
+  position: fixed;
+  display: none;
+}
+
+.black_box {
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  z-index: 100;
+  /* position: absolute; */
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.form_box {
+  width: 80%;
+  z-index: 200;
+  background-color: #f9fafb;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  border-radius: 10px;
+  padding: 15px;
+}
+

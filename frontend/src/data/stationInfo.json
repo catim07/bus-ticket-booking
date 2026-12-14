@@ -1,0 +1,11 @@
+{
+  "routesList": [
+    {
+      "routeId": "r001",
+      "departurePoint": "Ho Chi Minh",
+      "arrivalPoint": "Ha Noi",
+      "routeImg": "hcm_hn.jpg"
+    },
+    {}
+  ]
+}

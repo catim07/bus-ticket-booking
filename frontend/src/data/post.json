@@ -1,0 +1,124 @@
+{
+  "station": [
+    {
+      "id": "st001",
+      "head_title": "Bến xe Miền Đông",
+      "address": "Số 9 Đ. Ngô Gia Khảm, Q. Long Biên, Hà Nội",
+      "phoneNumber": "02438 271 529",
+      "info1": "Bến xe Miền Đông thuộc quận Long Biên, nằm về phía đông bắc và cách trung tâm thành phố hà Nội khoảng 1km, đây cũng là bến lâu đời cùng trải qua năm tháng với thành phố. Tuy khuôn viên chỉ 1,45ha so với các bến khác thì không quá rộng nhưng nơi đây vẫn tập trung rất nhiều các hãng xe khách uy tín và chất lượng. Mỗi ngày đều có hàng trăm lượt xe ra vào để vận chuyển khách đi các tỉnh, chủ yếu là di chuyển về các tỉnh phía Bắc.",
+      "head_img": "../assets/images/picture/benxegialam/1.jpg",
+      "img1": "",
+      "info2": "Hệ thống giao thông xung quanh có đầy đủ cả đường bộ, đường sắt và đường thủy, trong đó đường bộ có tuyến quốc lộ 1A, quốc lộ 5 và cao tốc đi Hải Phòng, Lạng Sơn cũng khá tiện cho các phương tiện di chuyển theo hướng quốc lộ đến các tỉnh thành lân cận. Trong bến xe Miền Đông có nhiều dịch vụ hạ tầng như sảnh chờ rộng, sang trọng với các quầy bán vé khang trang có bảng chỉ dẫn màu sắc nổi bật dễ nhận biết.",
+      "info3": "Khu vực các hàng quán phục vụ ăn uống, giải khát, được sắp xếp riêng biệt tiện lợi và bảo đảm vệ sinh sạch sẽ. Bên cạnh đó là các lối ra nơi đỗ xe dành cho hành khách được trang bị mái che và phân luồng khoa học tránh được tình trạng lộn xộn. Ngoài ra, với sự kiểm soát và công tác chặt chẽ của đội ngũ quản lý và an ninh mà dù lượt xe di chuyển tại bến vô cùng đông đúc nhưng vẫn không có việc mất trật tự xảy ra.",
+      "img2": "../assets/images/picture/benxegialam/1.jpg",
+      "img": {
+        "img1": "../assets/images/picture/benxegialam/1.jpg",
+        "img2": "../assets/images/picture/benxegialam/1.jpg",
+        "img3": "../assets/images/picture/benxegialam/1.jpg"
+      },
+      "routes_list": [{ "name": "Bến xe Miền Đông Hà Nội đi Lào Cai" }],
+      "routes": [
+        {
+          "car_Name": "Nhà xe Ô Hô",
+          "info": [
+            "Hoạt động chuyên chở từ Xe Hà Nội đi Hải Phòng bằng xe ghế ngồi 29 chỗ đời mới được nhiều khách hàng cho đánh giá tốt là hãng xe Ô Hô.",
+            "Tại bến xe Miền Đông – Hà Nội xe đi liên tục cách 20 phút đến 40 phút sẽ chạy một chuyến từ 06:00 cho đến 18:30. Từ bến xe Tiên Lãng – Hải Phòng chuyến đầu đi lúc 05:25 và cách 30 phút sẽ chạy một chuyến cho đến chuyến cuối là 18:15, giá vé tham khảo cho cả hai đầu văn phòng là 90.000 đồng/vé.",
+            "Tiêu chí phục vụ được chú trọng vào sự chuyên nghiệp trong cả phương tiện và thái độ của nhân viên cùng sự di chuyển an toàn nên luôn được nhiều quý khách lựa chọn đồng hành trong nhiều năm qua.",
+            "Trụ sở chính: số 602 Trường Chinh, Q. Kiến An, Hải Phòng."
+          ],
+          "img_route": "../assets/images/picture/benxegialam/1.jpg"
+        },
+        {
+          "car_Name": " Nhà xe Nam Thắng",
+          "info": [
+            "Hãng xe Nam Thắng Limousine chỉ mới được thành lập vài năm gần đây trên tuyến từ Xe Hà Nội đi Lào Cai nhưng khá được khách yêu thích.",
+            "Đưa vào phục vụ khách bằng xe ghế ngồi Limousine 9 chỗ, hàng ngày sẽ có chuyến xuất phát tại bến xe Miền Đông Hà Nội vào 06:30 – 07:00, chiều đi từ bến xe Lào Cai về xe khởi hành vào 14:30 – 15:00. Giá vé cho khách tham khảo với ghế đầu+ghế cuối là 320.000 đồng/vé, ghế giữa là 370.000 đồng/vé.",
+            "Trên xe được trang bị nhiều tiện nghi hiện đại như: tivi, wifi, cổng sạc USB, khăn lạnh, nước khoáng và đồ ăn nhẹ miễn phí cho hành khách.",
+            "Hiện tại xe có hỗ trợ trung chuyển khách tận nơi miễn phí tại một số khu vực trong Hà Nội như quận Long Biên, Phố cổ, Nhà hát Lớn, Tòa nhà Lotte,… và các khách sạn trong trung tâm thị trấn Sapa – Lào Cai."
+          ],
+          "img_route": "../assets/images/picture/benxegialam/1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "st002",
+      "head_title": "Bến xe Miền Tây",
+      "address": "Số 9 Đ. Ngô Gia Khảm, Q. Long Biên, Hà Nội",
+      "phoneNumber": "02438 271 529",
+      "info1": "Bến xe Miền Tây thuộc quận Long Biên, nằm về phía đông bắc và cách trung tâm thành phố hà Nội khoảng 1km, đây cũng là bến lâu đời cùng trải qua năm tháng với thành phố. Tuy khuôn viên chỉ 1,45ha so với các bến khác thì không quá rộng nhưng nơi đây vẫn tập trung rất nhiều các hãng xe khách uy tín và chất lượng. Mỗi ngày đều có hàng trăm lượt xe ra vào để vận chuyển khách đi các tỉnh, chủ yếu là di chuyển về các tỉnh phía Bắc.",
+      "head_img": "../assets/images/picture/benxegialam/1.jpg",
+      "img1": "../assets/images/picture/benxegialam/1.jpg",
+      "info2": "Hệ thống giao thông xung quanh có đầy đủ cả đường bộ, đường sắt và đường thủy, trong đó đường bộ có tuyến quốc lộ 1A, quốc lộ 5 và cao tốc đi Hải Phòng, Lạng Sơn cũng khá tiện cho các phương tiện di chuyển theo hướng quốc lộ đến các tỉnh thành lân cận. Trong bến xe Miền Tây có nhiều dịch vụ hạ tầng như sảnh chờ rộng, sang trọng với các quầy bán vé khang trang có bảng chỉ dẫn màu sắc nổi bật dễ nhận biết.",
+      "info3": "Khu vực các hàng quán phục vụ ăn uống, giải khát, được sắp xếp riêng biệt tiện lợi và bảo đảm vệ sinh sạch sẽ. Bên cạnh đó là các lối ra nơi đỗ xe dành cho hành khách được trang bị mái che và phân luồng khoa học tránh được tình trạng lộn xộn. Ngoài ra, với sự kiểm soát và công tác chặt chẽ của đội ngũ quản lý và an ninh mà dù lượt xe di chuyển tại bến vô cùng đông đúc nhưng vẫn không có việc mất trật tự xảy ra.",
+      "img2": "../assets/images/picture/benxegialam/1.jpg",
+      "img": {
+        "img1": "../assets/images/picture/benxegialam/1.jpg",
+        "img2": "../assets/images/picture/benxegialam/1.jpg",
+        "img3": "../assets/images/picture/benxegialam/1.jpg"
+      },
+      "routes_list": [{ "name": "Bến xe Miền Tây Hà Nội đi Lào Cai" }],
+      "routes": [
+        {
+          "car_Name": "Nhà xe Ô Hô",
+          "info": [
+            "Hoạt động chuyên chở từ Xe Hà Nội đi Hải Phòng bằng xe ghế ngồi 29 chỗ đời mới được nhiều khách hàng cho đánh giá tốt là hãng xe Ô Hô.",
+            "Tại bến xe Miền Tây – Hà Nội xe đi liên tục cách 20 phút đến 40 phút sẽ chạy một chuyến từ 06:00 cho đến 18:30. Từ bến xe Tiên Lãng – Hải Phòng chuyến đầu đi lúc 05:25 và cách 30 phút sẽ chạy một chuyến cho đến chuyến cuối là 18:15, giá vé tham khảo cho cả hai đầu văn phòng là 90.000 đồng/vé.",
+            "Tiêu chí phục vụ được chú trọng vào sự chuyên nghiệp trong cả phương tiện và thái độ của nhân viên cùng sự di chuyển an toàn nên luôn được nhiều quý khách lựa chọn đồng hành trong nhiều năm qua.",
+            "Trụ sở chính: số 602 Trường Chinh, Q. Kiến An, Hải Phòng."
+          ],
+          "img_route": "../assets/images/picture/benxegialam/1.jpg"
+        },
+        {
+          "car_Name": " Nhà xe Nam Thắng",
+          "info": [
+            "Hãng xe Nam Thắng Limousine chỉ mới được thành lập vài năm gần đây trên tuyến từ Xe Hà Nội đi Lào Cai nhưng khá được khách yêu thích.",
+            "Đưa vào phục vụ khách bằng xe ghế ngồi Limousine 9 chỗ, hàng ngày sẽ có chuyến xuất phát tại bến xe Miền Tây Hà Nội vào 06:30 – 07:00, chiều đi từ bến xe Lào Cai về xe khởi hành vào 14:30 – 15:00. Giá vé cho khách tham khảo với ghế đầu+ghế cuối là 320.000 đồng/vé, ghế giữa là 370.000 đồng/vé.",
+            "Trên xe được trang bị nhiều tiện nghi hiện đại như: tivi, wifi, cổng sạc USB, khăn lạnh, nước khoáng và đồ ăn nhẹ miễn phí cho hành khách.",
+            "Hiện tại xe có hỗ trợ trung chuyển khách tận nơi miễn phí tại một số khu vực trong Hà Nội như quận Long Biên, Phố cổ, Nhà hát Lớn, Tòa nhà Lotte,… và các khách sạn trong trung tâm thị trấn Sapa – Lào Cai."
+          ],
+          "img_route": "../assets/images/picture/benxegialam/1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "st003",
+      "head_title": "Bến xe An Sương",
+      "address": "Số 9 Đ. Ngô Gia Khảm, Q. Long Biên, Hà Nội",
+      "phoneNumber": "02438 271 529",
+      "info1": "Bến xe An Sương thuộc quận Long Biên, nằm về phía đông bắc và cách trung tâm thành phố hà Nội khoảng 1km, đây cũng là bến lâu đời cùng trải qua năm tháng với thành phố. Tuy khuôn viên chỉ 1,45ha so với các bến khác thì không quá rộng nhưng nơi đây vẫn tập trung rất nhiều các hãng xe khách uy tín và chất lượng. Mỗi ngày đều có hàng trăm lượt xe ra vào để vận chuyển khách đi các tỉnh, chủ yếu là di chuyển về các tỉnh phía Bắc.",
+      "head_img": "../assets/images/picture/benxegialam/1.jpg",
+      "img1": "../assets/images/picture/benxegialam/1.jpg",
+      "info2": "Hệ thống giao thông xung quanh có đầy đủ cả đường bộ, đường sắt và đường thủy, trong đó đường bộ có tuyến quốc lộ 1A, quốc lộ 5 và cao tốc đi Hải Phòng, Lạng Sơn cũng khá tiện cho các phương tiện di chuyển theo hướng quốc lộ đến các tỉnh thành lân cận. Trong bến xe An Sương có nhiều dịch vụ hạ tầng như sảnh chờ rộng, sang trọng với các quầy bán vé khang trang có bảng chỉ dẫn màu sắc nổi bật dễ nhận biết.",
+      "info3": "Khu vực các hàng quán phục vụ ăn uống, giải khát, được sắp xếp riêng biệt tiện lợi và bảo đảm vệ sinh sạch sẽ. Bên cạnh đó là các lối ra nơi đỗ xe dành cho hành khách được trang bị mái che và phân luồng khoa học tránh được tình trạng lộn xộn. Ngoài ra, với sự kiểm soát và công tác chặt chẽ của đội ngũ quản lý và an ninh mà dù lượt xe di chuyển tại bến vô cùng đông đúc nhưng vẫn không có việc mất trật tự xảy ra.",
+      "img2": "../assets/images/picture/benxegialam/1.jpg",
+      "img": {
+        "img1": "../assets/images/picture/benxegialam/1.jpg",
+        "img2": "../assets/images/picture/benxegialam/1.jpg",
+        "img3": "../assets/images/picture/benxegialam/1.jpg"
+      },
+      "routes_list": [{ "name": "Bến xe An Sương Hà Nội đi Lào Cai" }],
+      "routes": [
+        {
+          "car_Name": "Nhà xe Ô Hô",
+          "info": [
+            "Hoạt động chuyên chở từ Xe Hà Nội đi Hải Phòng bằng xe ghế ngồi 29 chỗ đời mới được nhiều khách hàng cho đánh giá tốt là hãng xe Ô Hô.",
+            "Tại bến xe An Sương – Hà Nội xe đi liên tục cách 20 phút đến 40 phút sẽ chạy một chuyến từ 06:00 cho đến 18:30. Từ bến xe Tiên Lãng – Hải Phòng chuyến đầu đi lúc 05:25 và cách 30 phút sẽ chạy một chuyến cho đến chuyến cuối là 18:15, giá vé tham khảo cho cả hai đầu văn phòng là 90.000 đồng/vé.",
+            "Tiêu chí phục vụ được chú trọng vào sự chuyên nghiệp trong cả phương tiện và thái độ của nhân viên cùng sự di chuyển an toàn nên luôn được nhiều quý khách lựa chọn đồng hành trong nhiều năm qua.",
+            "Trụ sở chính: số 602 Trường Chinh, Q. Kiến An, Hải Phòng."
+          ],
+          "img_route": "../assets/images/picture/benxegialam/1.jpg"
+        },
+        {
+          "car_Name": " Nhà xe Nam Thắng",
+          "info": [
+            "Hãng xe Nam Thắng Limousine chỉ mới được thành lập vài năm gần đây trên tuyến từ Xe Hà Nội đi Lào Cai nhưng khá được khách yêu thích.",
+            "Đưa vào phục vụ khách bằng xe ghế ngồi Limousine 9 chỗ, hàng ngày sẽ có chuyến xuất phát tại bến xe An Sương Hà Nội vào 06:30 – 07:00, chiều đi từ bến xe Lào Cai về xe khởi hành vào 14:30 – 15:00. Giá vé cho khách tham khảo với ghế đầu+ghế cuối là 320.000 đồng/vé, ghế giữa là 370.000 đồng/vé.",
+            "Trên xe được trang bị nhiều tiện nghi hiện đại như: tivi, wifi, cổng sạc USB, khăn lạnh, nước khoáng và đồ ăn nhẹ miễn phí cho hành khách.",
+            "Hiện tại xe có hỗ trợ trung chuyển khách tận nơi miễn phí tại một số khu vực trong Hà Nội như quận Long Biên, Phố cổ, Nhà hát Lớn, Tòa nhà Lotte,… và các khách sạn trong trung tâm thị trấn Sapa – Lào Cai."
+          ],
+          "img_route": "../assets/images/picture/benxegialam/1.jpg"
+        }
+      ]
+    }
+  ]
+}
