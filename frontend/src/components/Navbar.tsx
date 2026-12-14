@@ -29,15 +29,7 @@ export function Navbar() {
       <nav className="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
         <div className="container">
           <Link href="/" className="navbar-brand d-flex align-items-center">
-            <img
-              src="/assets/images/logo.png"
-              alt={VI.brand.name}
-              className="logo"
-              style={{ height: 42, width: 'auto' }}
-              onError={(e) => {
-                (e.currentTarget as HTMLImageElement).style.display = 'none';
-              }}
-            />
+            <i className="fa-solid fa-bus text-primary fs-4" />
             <span className="fw-bold ms-2 text-primary">VivuToday</span>
           </Link>
 
