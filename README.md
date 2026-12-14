@@ -55,16 +55,6 @@ flowchart LR
 
 ---
 
-## 🖼 Thư viện ảnh (chụp từ bản đang chạy)
-
-| Trang chủ (Desktop 1440px) | Đặt vé & Lọc chuyến (Desktop 1440px) |
-|---|---|
-| ![Home 1440](docs/screenshots/home-1440.png) | ![Booking 1440](docs/screenshots/booking-1440.png) |
-
-| Tra cứu vé (Desktop 1440px) | Trang chủ (Mobile 390px) |
-|---|---|
-| ![Ticket Check 1440](docs/screenshots/ticket-check-1440.png) | ![Home 390](docs/screenshots/home-390.png) |
-
 ---
 
 ## 🚀 Chạy dự án trong 3 lệnh
